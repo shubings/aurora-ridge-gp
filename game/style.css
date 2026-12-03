@@ -1,0 +1,34 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b0e1a;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+#stage {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(1200px 600px at 50% 30%, #1b2340 0%, #0b0e1a 70%);
+}
+canvas#game {
+  display: block;
+  width: min(1280px, 100vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  background: #000;
+}
+#hint {
+  margin-top: 10px;
+  color: #8fa3c8;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  text-align: center;
+  padding: 0 12px;
+}
